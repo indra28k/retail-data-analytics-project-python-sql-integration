@@ -104,7 +104,7 @@ This project demonstrates a solid understanding of the data analytics lifecycle,
 
 Feel free to explore the project and reach out with any questions or feedback. I am always interested in connecting with professionals in the data analytics and business intelligence space.
 
-**LinkedIn:** https://www.linkedin.com/in/indrakumarsiripurapu
+**LinkedIn:** https://www.linkedin.com/in/indra-kumar-siripurapu1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 
 **Email:** indra.siripurapu22@gmail.com
 
